@@ -1,0 +1,42 @@
+body {
+    background-color: aquamarine;
+}
+
+div {
+    border: 2px solid brown;
+}
+/* todo comentario e um comentario*/
+header {
+    background-color:blueviolet; /* cor de fundo */
+    color:azure; /* cor do texto*/
+}
+h2{
+    color: indigo;
+}
+
+.verdinho { 
+    color:green;
+}
+section { 
+    background-color: green;
+}
+
+nav{ 
+    background-color:yellowgreen;
+}
+#diferente {
+    color:blue;
+}
+main {
+    background-color: darkcyan;
+}
+article {
+    color: rgb(26, 3, 155);
+}
+aside {
+    background-color:blue;
+}
+footer { 
+    background-color: slategrey;
+}
+/* isso e um comentario*/
